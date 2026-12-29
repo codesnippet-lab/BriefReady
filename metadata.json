@@ -1,0 +1,6 @@
+{
+  "name": "BriefReady",
+  "description": "Evidence-backed AI requirement extraction platform that turns vague client messages into transparent, editable project briefs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
