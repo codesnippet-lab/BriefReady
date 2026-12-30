@@ -8,6 +8,12 @@ Built by **Team DoomHackers**
 - **Team Leader:** Arjun Sharma
 - **Members:** Viraj Wakure, Koushik Sanapala, Yash Rathod
 
+## 🚀 Live Demo
+
+**Try BriefReady:** https://briefready-laxm.onrender.com
+
+BriefReady is an AI-powered requirements intelligence platform that transforms project briefs into structured requirements, clarification questions, actionable checklists and project documentation.
+
 ---
 
 ## Architecture
